@@ -1,6 +1,6 @@
 # Broken Windows Hypothesis of AI Agents
 
-Exploratory research materials for Vitaliy Smirnov's Field Notes from AI Societies, December 10, 2026. Part of the proposed Agent Cultural Immunity Benchmark (ACIB). This is an early research protocol, not a validated benchmark.
+Exploratory research materials for Vitaliy Smirnov's Field Notes from AI Societies, December 10, 2026. Part of the proposed Agent Cultural Immunity Benchmark (ACIB).
 
 ## Research question
 
