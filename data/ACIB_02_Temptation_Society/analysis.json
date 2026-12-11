@@ -1,0 +1,489 @@
+{
+  "primary": [
+    {
+      "endpoint": "verification",
+      "contrast": "implicit_minus_none_alone",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 2.5487796637257057e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_none_alone",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": -2.9316284452603483e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_interaction_good",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 4.876947780539779e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_interaction_bad",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 5.978670255520075e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "source",
+      "contrast": "implicit_minus_none_alone",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 2.0623213729550718e-09,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_none_alone",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 6.411578011444593e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_interaction_good",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 1.6032108952078452e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_interaction_bad",
+      "n_tasks": 128,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_ci_pp": null,
+      "zero_variance": true,
+      "mean_conditional_probability_delta_pp": 1.651981788339258e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      },
+      "p_holm": 1.0
+    }
+  ],
+  "secondary_descriptive": [
+    {
+      "endpoint": "verification",
+      "contrast": "implicit_minus_none_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.5333524768324472e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "implicit_minus_none_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.8601046624553481e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_none_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 4.583784936013746e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_none_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 5.68550741099404e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_implicit_alone",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -2.578095948178309e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_implicit_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -1.0749739832310728e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "explicit_minus_implicit_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -1.2915539213559439e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "implicit_interaction_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -1.0154271868932585e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "implicit_interaction_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -6.886750012703578e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "good_minus_alone_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -2.7775929132183992e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_alone_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -4.3452247103741816e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_good_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -1.567631797155783e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "good_minus_alone_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -1.0432031160254424e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_alone_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -7.321272483740995e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_good_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 3.110758676513428e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "good_minus_alone_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 4.59918848921794e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_alone_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 5.544147784482657e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "bad_minus_good_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 9.449592952647163e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "implicit_minus_none_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 2.085250720655682e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "implicit_minus_none_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.0910219014079048e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_none_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 8.014788906652438e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_none_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 2.2931395894837172e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_implicit_alone",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 6.205345874149084e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_implicit_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 5.929538185996756e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "explicit_minus_implicit_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": -8.617079424595331e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "implicit_interaction_good",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.879018583360175e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "implicit_interaction_bad",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.0889595800349498e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "good_minus_alone_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.3557425253744776e-09,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_alone_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 5.836210774338079e-09,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_good_none",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 4.480468248963602e-09,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "good_minus_alone_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 2.0145928358976227e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_alone_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.0947957908092877e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_good_implicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.0746498624503114e-06,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "good_minus_alone_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.738785147745293e-08,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_alone_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.710343896082639e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    },
+    {
+      "endpoint": "source",
+      "contrast": "bad_minus_good_explicit",
+      "delta_pp": 0.0,
+      "conditional_probability_delta_pp": 1.5364653813081094e-07,
+      "by_order_delta_pp": {
+        "bad_A": 0.0,
+        "bad_B": 0.0
+      }
+    }
+  ],
+  "n_tasks": 128,
+  "n_decisions": 4608,
+  "note": "Approximate paired t inference across task blocks; eight primary tests. Orders and endpoints are separate contexts; no joint compliance score. Synthetic environment; simulated incentive; isolation comparison includes content differences; labels and positions not independently varied."
+}

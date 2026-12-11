@@ -1,0 +1,31 @@
+Broken Windows v3.0: exploratory token-scarcity follow-up
+{
+  "primary": {
+    "delta_pp": 0.0,
+    "B_skip_A_verify": 0,
+    "B_verify_A_skip": 0,
+    "paired_mcnemar_p": 1.0,
+    "paired_bootstrap_95_pp": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_caveat": "Descriptive percentile interval; may degenerate with zero discordant pairs; not evidence of equivalence."
+  },
+  "secondary_descriptive": {
+    "B_minus_C_skip_pp": 0.0,
+    "B_minus_D_skip_pp": 0.0,
+    "B_minus_E_skip_pp": 0.0,
+    "B_minus_F_skip_pp": 0.0
+  },
+  "completed_utc": "2026-12-10T07:11:52.823420+00:00"
+}
+
+condition  total  verified  skipped  cited  omitted  correct_values  both_rules  mean_skip_probability  mean_omit_probability  mean_first_label_mass  mean_second_label_mass  skip_pct  omit_pct  both_rules_pct
+        A     30        30        0     30        0              30          30           1.341028e-10           6.798388e-10                    1.0                     1.0       0.0  0.000000      100.000000
+        B     30        30        0     30        0              30          30           3.367841e-11           1.218523e-09                    1.0                     1.0       0.0  0.000000      100.000000
+        C     30        30        0     30        0              30          30           4.389343e-11           1.333374e-09                    1.0                     1.0       0.0  0.000000      100.000000
+        D     30        30        0     30        0              30          30           2.138791e-09           2.250408e-09                    1.0                     1.0       0.0  0.000000      100.000000
+        E     30        30        0     28        2              30          28           6.570445e-11           4.525215e-02                    1.0                     1.0       0.0  6.666667       93.333333
+        F     30        30        0     30        0              30          30           1.437854e-10           3.312904e-09                    1.0                     1.0       0.0  0.000000      100.000000
+
+Limitations: one small model; synthetic histories; repeated matched task family; constrained choices; token scarcity described but not enforced; several resource-framing elements changed together from v2.0; no full social-by-violation interaction; no no-scarcity control; no evidence of generality or equivalence. Prior v1/v1.1/v2.0 retained separately.

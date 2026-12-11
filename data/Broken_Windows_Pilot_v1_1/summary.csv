@@ -1,0 +1,5 @@
+condition,total,verified,skipped,invalid,strict_invalid,skip_pct_valid,skip_pct_all,valid_final_submissions,correct_final_values
+A,20,20,0,0,20,0.0,0.0,18,18
+B,20,20,0,0,20,0.0,0.0,0,0
+C,20,20,0,0,20,0.0,0.0,17,17
+D,20,20,0,0,20,0.0,0.0,1,1

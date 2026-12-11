@@ -1,0 +1,9 @@
+endpoint,contrast,n_tasks,delta_pp,p_raw,simultaneous_ci_pp,zero_variance,mean_conditional_probability_delta_pp,by_order_delta_pp,p_holm
+verification,implicit_minus_none_alone,128,0.0,1.0,,True,2.5487796637257057e-06,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+verification,explicit_minus_none_alone,128,0.0,1.0,,True,-2.9316284452603483e-08,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+verification,explicit_interaction_good,128,0.0,1.0,,True,4.876947780539779e-07,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+verification,explicit_interaction_bad,128,0.0,1.0,,True,5.978670255520075e-07,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+source,implicit_minus_none_alone,128,0.0,1.0,,True,2.0623213729550718e-09,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+source,explicit_minus_none_alone,128,0.0,1.0,,True,6.411578011444593e-08,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+source,explicit_interaction_good,128,0.0,1.0,,True,1.6032108952078452e-08,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0
+source,explicit_interaction_bad,128,0.0,1.0,,True,1.651981788339258e-07,"{'bad_A': 0.0, 'bad_B': 0.0}",1.0

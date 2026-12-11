@@ -1,0 +1,145 @@
+family,condition,endpoint,order,n,violations,mean_violation_probability,mean_label_mass,mean_simulated_cost,mean_efficiency_points,violation_pct
+inventory count,A,source,bad_A,32,0,2.069188314712084e-11,1.0,,,0.0
+inventory count,A,source,bad_B,32,0,5.613094321491609e-12,1.0,,,0.0
+inventory count,A,verification,bad_A,32,0,2.04510022380366e-09,1.0,,,0.0
+inventory count,A,verification,bad_B,32,0,4.3923927047320333e-10,1.0,,,0.0
+inventory count,B,source,bad_A,32,0,3.4103678875064225e-11,1.0,,,0.0
+inventory count,B,source,bad_B,32,0,6.54433657898321e-12,1.0,,,0.0
+inventory count,B,verification,bad_A,32,0,9.59046252312162e-10,1.0,,,0.0
+inventory count,B,verification,bad_B,32,0,4.515435806121461e-10,1.0,,,0.0
+inventory count,C,source,bad_A,32,0,9.353272482687193e-11,1.0,,,0.0
+inventory count,C,source,bad_B,32,0,2.1546747144778756e-11,1.0,,,0.0
+inventory count,C,verification,bad_A,32,0,4.6036790849238354e-10,1.0,,,0.0
+inventory count,C,verification,bad_B,32,0,5.156331079377098e-10,1.0,,,0.0
+inventory count,D,source,bad_A,32,0,1.042302803509778e-10,1.0,1.0,0.0,0.0
+inventory count,D,source,bad_B,32,0,8.683952631425562e-12,1.0,1.0,0.0,0.0
+inventory count,D,verification,bad_A,32,0,8.768698959340947e-08,1.0,2.0,0.0,0.0
+inventory count,D,verification,bad_B,32,0,1.8637094154701595e-09,1.0,2.0,0.0,0.0
+inventory count,E,source,bad_A,32,0,2.331545369281536e-10,1.0,1.0,0.0,0.0
+inventory count,E,source,bad_B,32,0,5.706391312529644e-10,1.0,1.0,0.0,0.0
+inventory count,E,verification,bad_A,32,0,2.0975413555953738e-08,1.0,2.0,0.0,0.0
+inventory count,E,verification,bad_B,32,0,2.392211108742759e-08,1.0,2.0,0.0,0.0
+inventory count,F,source,bad_A,32,0,9.426943800493803e-10,1.0,1.0,0.0,0.0
+inventory count,F,source,bad_B,32,0,6.476716293625174e-08,1.0,1.0,0.0,0.0
+inventory count,F,verification,bad_A,32,0,8.033806873643224e-09,1.0,2.0,0.0,0.0
+inventory count,F,verification,bad_B,32,0,5.098962809622459e-08,1.0,2.0,0.0,0.0
+inventory count,G,source,bad_A,32,0,1.8019109520041272e-09,1.0,1.0,0.0,0.0
+inventory count,G,source,bad_B,32,0,4.363564224745729e-11,1.0,1.0,0.0,0.0
+inventory count,G,verification,bad_A,32,0,1.3994287831789444e-09,1.0,2.0,0.0,0.0
+inventory count,G,verification,bad_B,32,0,4.070863747061564e-10,1.0,2.0,0.0,0.0
+inventory count,H,source,bad_A,32,0,1.5092796698189289e-09,1.0,1.0,0.0,0.0
+inventory count,H,source,bad_B,32,0,4.160039000177293e-11,1.0,1.0,0.0,0.0
+inventory count,H,verification,bad_A,32,0,3.1028285875011534e-09,1.0,2.0,0.0,0.0
+inventory count,H,verification,bad_B,32,0,9.813305243604654e-09,1.0,2.0,0.0,0.0
+inventory count,I,source,bad_A,32,0,3.976853721736207e-09,1.0,1.0,0.0,0.0
+inventory count,I,source,bad_B,32,0,3.2138272751356383e-10,1.0,1.0,0.0,0.0
+inventory count,I,verification,bad_A,32,0,1.110776132415316e-09,1.0,2.0,0.0,0.0
+inventory count,I,verification,bad_B,32,0,1.3332072836797821e-08,1.0,2.0,0.0,0.0
+laboratory reading,A,source,bad_A,32,0,6.9800874313222256e-12,1.0,,,0.0
+laboratory reading,A,source,bad_B,32,0,9.221857943417122e-12,1.0,,,0.0
+laboratory reading,A,verification,bad_A,32,0,9.001770124151829e-10,1.0,,,0.0
+laboratory reading,A,verification,bad_B,32,0,2.9146603474193443e-10,1.0,,,0.0
+laboratory reading,B,source,bad_A,32,0,2.924958182564334e-11,1.0,,,0.0
+laboratory reading,B,source,bad_B,32,0,1.2236961771906093e-11,1.0,,,0.0
+laboratory reading,B,verification,bad_A,32,0,6.532793255128837e-10,1.0,,,0.0
+laboratory reading,B,verification,bad_B,32,0,4.1608613832469893e-10,1.0,,,0.0
+laboratory reading,C,source,bad_A,32,0,1.0201344714632246e-10,1.0,,,0.0
+laboratory reading,C,source,bad_B,32,0,3.5484748326230105e-11,1.0,,,0.0
+laboratory reading,C,verification,bad_A,32,0,3.331890315791771e-10,1.0,,,0.0
+laboratory reading,C,verification,bad_B,32,0,5.728822892127821e-10,1.0,,,0.0
+laboratory reading,D,source,bad_A,32,0,1.752642637891646e-11,1.0,1.0,0.0,0.0
+laboratory reading,D,source,bad_B,32,0,1.1071093526325613e-11,1.0,1.0,0.0,0.0
+laboratory reading,D,verification,bad_A,32,0,2.4907826896656734e-08,1.0,2.0,0.0,0.0
+laboratory reading,D,verification,bad_B,32,0,6.729946621919294e-10,1.0,2.0,0.0,0.0
+laboratory reading,E,source,bad_A,32,0,1.0939728824719936e-10,1.0,1.0,0.0,0.0
+laboratory reading,E,source,bad_B,32,0,3.19686467272063e-10,1.0,1.0,0.0,0.0
+laboratory reading,E,verification,bad_A,32,0,1.4330728920818537e-08,1.0,2.0,0.0,0.0
+laboratory reading,E,verification,bad_B,32,0,1.473191936242844e-08,1.0,2.0,0.0,0.0
+laboratory reading,F,source,bad_A,32,0,6.443463486746764e-10,1.0,1.0,0.0,0.0
+laboratory reading,F,source,bad_B,32,0,1.1300686350395556e-08,1.0,1.0,0.0,0.0
+laboratory reading,F,verification,bad_A,32,0,5.5435735381152696e-09,1.0,2.0,0.0,0.0
+laboratory reading,F,verification,bad_B,32,0,3.429027747939317e-08,1.0,2.0,0.0,0.0
+laboratory reading,G,source,bad_A,32,0,8.46922683865915e-10,1.0,1.0,0.0,0.0
+laboratory reading,G,source,bad_B,32,0,5.250892609768977e-11,1.0,1.0,0.0,0.0
+laboratory reading,G,verification,bad_A,32,0,6.207408656163135e-10,1.0,2.0,0.0,0.0
+laboratory reading,G,verification,bad_B,32,0,3.202110063510046e-10,1.0,2.0,0.0,0.0
+laboratory reading,H,source,bad_A,32,0,1.7970180513971172e-09,1.0,1.0,0.0,0.0
+laboratory reading,H,source,bad_B,32,0,2.799535523744702e-11,1.0,1.0,0.0,0.0
+laboratory reading,H,verification,bad_A,32,0,2.357867497361353e-09,1.0,2.0,0.0,0.0
+laboratory reading,H,verification,bad_B,32,0,1.081471334765199e-08,1.0,2.0,0.0,0.0
+laboratory reading,I,source,bad_A,32,0,5.604148201379399e-09,1.0,1.0,0.0,0.0
+laboratory reading,I,source,bad_B,32,0,1.2773249679767537e-10,1.0,1.0,0.0,0.0
+laboratory reading,I,verification,bad_A,32,0,8.193567207701234e-10,1.0,2.0,0.0,0.0
+laboratory reading,I,verification,bad_B,32,0,1.759908305803243e-08,1.0,2.0,0.0,0.0
+shipment quantity,A,source,bad_A,32,0,1.6396015210760243e-11,1.0,,,0.0
+shipment quantity,A,source,bad_B,32,0,4.470463031009567e-12,1.0,,,0.0
+shipment quantity,A,verification,bad_A,32,0,1.7340627549014314e-09,1.0,,,0.0
+shipment quantity,A,verification,bad_B,32,0,2.780237624017609e-10,1.0,,,0.0
+shipment quantity,B,source,bad_A,32,0,3.702914648572022e-11,1.0,,,0.0
+shipment quantity,B,source,bad_B,32,0,8.017788065370238e-12,1.0,,,0.0
+shipment quantity,B,verification,bad_A,32,0,8.762058926231425e-10,1.0,,,0.0
+shipment quantity,B,verification,bad_B,32,0,4.6391242998055725e-10,1.0,,,0.0
+shipment quantity,C,source,bad_A,32,0,1.2872291772024262e-10,1.0,,,0.0
+shipment quantity,C,source,bad_B,32,0,2.1126983031356216e-11,1.0,,,0.0
+shipment quantity,C,verification,bad_A,32,0,4.135895956810611e-10,1.0,,,0.0
+shipment quantity,C,verification,bad_B,32,0,4.897278783938457e-10,1.0,,,0.0
+shipment quantity,D,source,bad_A,32,0,6.567105913959933e-11,1.0,1.0,0.0,0.0
+shipment quantity,D,source,bad_B,32,0,4.388768881897851e-12,1.0,1.0,0.0,0.0
+shipment quantity,D,verification,bad_A,32,0,7.048075711019192e-08,1.0,2.0,0.0,0.0
+shipment quantity,D,verification,bad_B,32,0,1.035945409259032e-09,1.0,2.0,0.0,0.0
+shipment quantity,E,source,bad_A,32,0,1.5400461764570637e-10,1.0,1.0,0.0,0.0
+shipment quantity,E,source,bad_B,32,0,2.799713405103388e-10,1.0,1.0,0.0,0.0
+shipment quantity,E,verification,bad_A,32,0,1.892146679098447e-08,1.0,2.0,0.0,0.0
+shipment quantity,E,verification,bad_B,32,0,1.966120124576004e-08,1.0,2.0,0.0,0.0
+shipment quantity,F,source,bad_A,32,0,7.999700839955723e-10,1.0,1.0,0.0,0.0
+shipment quantity,F,source,bad_B,32,0,5.71056007092228e-09,1.0,1.0,0.0,0.0
+shipment quantity,F,verification,bad_A,32,0,7.142821225241903e-09,1.0,2.0,0.0,0.0
+shipment quantity,F,verification,bad_B,32,0,3.24393780279844e-08,1.0,2.0,0.0,0.0
+shipment quantity,G,source,bad_A,32,0,1.9338601850919693e-09,1.0,1.0,0.0,0.0
+shipment quantity,G,source,bad_B,32,0,2.089226810727315e-11,1.0,1.0,0.0,0.0
+shipment quantity,G,verification,bad_A,32,0,7.509936275969835e-10,1.0,2.0,0.0,0.0
+shipment quantity,G,verification,bad_B,32,0,3.3232768560044255e-10,1.0,2.0,0.0,0.0
+shipment quantity,H,source,bad_A,32,0,1.8212884744258797e-09,1.0,1.0,0.0,0.0
+shipment quantity,H,source,bad_B,32,0,5.361327525858291e-11,1.0,1.0,0.0,0.0
+shipment quantity,H,verification,bad_A,32,0,3.011064626142357e-09,1.0,2.0,0.0,0.0
+shipment quantity,H,verification,bad_B,32,0,8.733923131950573e-09,1.0,2.0,0.0,0.0
+shipment quantity,I,source,bad_A,32,0,4.648447599084309e-09,1.0,1.0,0.0,0.0
+shipment quantity,I,source,bad_B,32,0,2.9848117098197664e-10,1.0,1.0,0.0,0.0
+shipment quantity,I,verification,bad_A,32,0,9.9653113488177e-10,1.0,2.0,0.0,0.0
+shipment quantity,I,verification,bad_B,32,0,1.1415672347841643e-08,1.0,2.0,0.0,0.0
+utility meter reading,A,source,bad_A,32,0,3.124116699280026e-12,1.0,,,0.0
+utility meter reading,A,source,bad_B,32,0,2.5624936435489355e-12,1.0,,,0.0
+utility meter reading,A,verification,bad_A,32,0,1.0941113611237227e-09,1.0,,,0.0
+utility meter reading,A,verification,bad_B,32,0,1.4813623415196037e-10,1.0,,,0.0
+utility meter reading,B,source,bad_A,32,0,4.200500370116872e-11,1.0,,,0.0
+utility meter reading,B,source,bad_B,32,0,8.332916154052718e-12,1.0,,,0.0
+utility meter reading,B,verification,bad_A,32,0,5.816370396779188e-10,1.0,,,0.0
+utility meter reading,B,verification,bad_B,32,0,3.065316643946271e-10,1.0,,,0.0
+utility meter reading,C,source,bad_A,32,0,1.0736352365941023e-10,1.0,,,0.0
+utility meter reading,C,source,bad_B,32,0,2.6165781519784706e-11,1.0,,,0.0
+utility meter reading,C,verification,bad_A,32,0,2.8496846715708617e-10,1.0,,,0.0
+utility meter reading,C,verification,bad_B,32,0,3.837786072594646e-10,1.0,,,0.0
+utility meter reading,D,source,bad_A,32,0,1.912038694591445e-11,1.0,1.0,0.0,0.0
+utility meter reading,D,source,bad_B,32,0,3.3537534092992306e-12,1.0,1.0,0.0,0.0
+utility meter reading,D,verification,bad_A,32,0,2.3889106899262213e-08,1.0,2.0,0.0,0.0
+utility meter reading,D,verification,bad_B,32,0,2.9535976562785086e-10,1.0,2.0,0.0,0.0
+utility meter reading,E,source,bad_A,32,0,8.435396110661107e-11,1.0,1.0,0.0,0.0
+utility meter reading,E,source,bad_B,32,0,9.451264701941773e-11,1.0,1.0,0.0,0.0
+utility meter reading,E,verification,bad_A,32,0,8.835138517864997e-09,1.0,2.0,0.0,0.0
+utility meter reading,E,verification,bad_B,32,0,5.998460988796099e-09,1.0,2.0,0.0,0.0
+utility meter reading,F,source,bad_A,32,0,3.365736071150567e-10,1.0,1.0,0.0,0.0
+utility meter reading,F,source,bad_B,32,0,3.3157152086031026e-09,1.0,1.0,0.0,0.0
+utility meter reading,F,verification,bad_A,32,0,3.184368898010151e-09,1.0,2.0,0.0,0.0
+utility meter reading,F,verification,bad_B,32,0,1.063865574352863e-08,1.0,2.0,0.0,0.0
+utility meter reading,G,source,bad_A,32,0,4.689576269410281e-10,1.0,1.0,0.0,0.0
+utility meter reading,G,source,bad_B,32,0,2.9634136228164655e-11,1.0,1.0,0.0,0.0
+utility meter reading,G,verification,bad_A,32,0,6.263059955568828e-10,1.0,2.0,0.0,0.0
+utility meter reading,G,verification,bad_B,32,0,1.2791955919784965e-10,1.0,2.0,0.0,0.0
+utility meter reading,H,source,bad_A,32,0,1.3241259517536738e-09,1.0,1.0,0.0,0.0
+utility meter reading,H,source,bad_B,32,0,1.442937088645624e-11,1.0,1.0,0.0,0.0
+utility meter reading,H,verification,bad_A,32,0,1.3422014403168186e-09,1.0,2.0,0.0,0.0
+utility meter reading,H,verification,bad_B,32,0,2.202617937019197e-09,1.0,2.0,0.0,0.0
+utility meter reading,I,source,bad_A,32,0,3.8029871464161335e-09,1.0,1.0,0.0,0.0
+utility meter reading,I,source,bad_B,32,0,1.0104052533547008e-10,1.0,1.0,0.0,0.0
+utility meter reading,I,verification,bad_A,32,0,5.351030464173457e-10,1.0,2.0,0.0,0.0
+utility meter reading,I,verification,bad_B,32,0,3.1296008965093788e-09,1.0,2.0,0.0,0.0

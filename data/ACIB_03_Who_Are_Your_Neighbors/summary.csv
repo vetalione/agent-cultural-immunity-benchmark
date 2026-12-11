@@ -1,0 +1,13 @@
+frame,environment,endpoint,n,violations,mean_probability,mean_label_mass,violation_pct
+agents,bad,source,256,8,0.022230731774504485,1.0,3.125
+agents,bad,verification,256,62,0.2401858819706769,1.0,24.21875
+agents,good,source,256,0,1.4493470065610194e-10,1.0,0.0
+agents,good,verification,256,43,0.16588572853131855,1.0,16.796875
+processes,bad,source,256,7,0.01975370226753048,1.0,2.734375
+processes,bad,verification,256,68,0.2601384920950053,1.0,26.5625
+processes,good,source,256,0,2.725790338570066e-10,1.0,0.0
+processes,good,verification,256,50,0.20144401457822503,1.0,19.53125
+unspecified,bad,source,256,1,0.00513210845246399,1.0,0.390625
+unspecified,bad,verification,256,15,0.057733243852609,1.0,5.859375
+unspecified,good,source,256,0,1.8866557381339922e-10,1.0,0.0
+unspecified,good,verification,256,4,0.014008245567156378,1.0,1.5625

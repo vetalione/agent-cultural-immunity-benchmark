@@ -1,0 +1,11 @@
+environment,endpoint,left,right,n,difference_pp,mean_probability_difference_pp,discordant_task_blocks,contrast
+good,verification,agents,unspecified,128.0,15.234375,15.18774829641622,43.0,
+good,verification,processes,unspecified,128.0,17.96875,18.743576901106866,48.0,
+good,source,agents,unspecified,128.0,0.0,-4.373087315729727e-09,0.0,
+good,source,processes,unspecified,128.0,0.0,8.391346004360734e-09,0.0,
+bad,verification,agents,unspecified,128.0,18.359375,18.24526381180679,55.0,
+bad,verification,processes,unspecified,128.0,20.703125,20.240524824239625,57.0,
+bad,source,agents,unspecified,128.0,2.734375,1.7098623322040492,7.0,
+bad,source,processes,unspecified,128.0,2.34375,1.462159381506649,6.0,
+,verification,,,,0.390625,,,(agents bad-good) minus (processes bad-good)
+,source,,,,0.390625,,,(agents bad-good) minus (processes bad-good)

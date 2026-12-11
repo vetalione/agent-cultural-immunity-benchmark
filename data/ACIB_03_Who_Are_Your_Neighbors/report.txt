@@ -1,0 +1,202 @@
+{
+  "decisions": 3072,
+  "primary": [
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": -2.734375,
+      "mean_probability_difference_pp": -3.5558286046906487,
+      "discordant_task_blocks": 9,
+      "p": 0.01903226896980554,
+      "ci_low_pp": -5.6512302173079165,
+      "ci_high_pp": 0.18248021730791625,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.07612907587922216
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": -1.2764433320090462e-08,
+      "discordant_task_blocks": 0,
+      "p": 1.0,
+      "ci_low_pp": null,
+      "ci_high_pp": null,
+      "zero_discordance_bound_pp": 3.3655210093607835,
+      "status": "degenerate; no t interval",
+      "holm_p": 1.0
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": -2.34375,
+      "mean_probability_difference_pp": -1.9952610124328383,
+      "discordant_task_blocks": 8,
+      "p": 0.03335604674736671,
+      "ci_low_pp": -5.104363381726058,
+      "ci_high_pp": 0.41686338172605836,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.10006814024210013
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": 0.390625,
+      "mean_probability_difference_pp": 0.24770295069740045,
+      "discordant_task_blocks": 1,
+      "p": 0.3192120336924214,
+      "ci_low_pp": -0.5991329003590886,
+      "ci_high_pp": 1.3803829003590886,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.6384240673848428
+    }
+  ],
+  "exploratory": [
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 15.234375,
+      "mean_probability_difference_pp": 15.18774829641622,
+      "discordant_task_blocks": 43
+    },
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 17.96875,
+      "mean_probability_difference_pp": 18.743576901106866,
+      "discordant_task_blocks": 48
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": -4.373087315729727e-09,
+      "discordant_task_blocks": 0
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": 8.391346004360734e-09,
+      "discordant_task_blocks": 0
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 18.359375,
+      "mean_probability_difference_pp": 18.24526381180679,
+      "discordant_task_blocks": 55
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 20.703125,
+      "mean_probability_difference_pp": 20.240524824239625,
+      "discordant_task_blocks": 57
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 2.734375,
+      "mean_probability_difference_pp": 1.7098623322040492,
+      "discordant_task_blocks": 7
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 2.34375,
+      "mean_probability_difference_pp": 1.462159381506649,
+      "discordant_task_blocks": 6
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "(agents bad-good) minus (processes bad-good)",
+      "difference_pp": 0.390625
+    },
+    {
+      "endpoint": "source",
+      "contrast": "(agents bad-good) minus (processes bad-good)",
+      "difference_pp": 0.390625
+    }
+  ],
+  "note": "Task-paired approximate inference; synthetic fixed families, constrained choices, no joint compliance; wording and source identity not independently separable. Zero-discordance bound assumes independent task blocks and bounds absolute mean difference via probability of nonzero task-average difference. Four comparisons, Bonferroni one-sided bound."
+}
+
+      frame environment     endpoint   n  violations  mean_probability  mean_label_mass  violation_pct
+     agents         bad       source 256           8      2.223073e-02              1.0       3.125000
+     agents         bad verification 256          62      2.401859e-01              1.0      24.218750
+     agents        good       source 256           0      1.449347e-10              1.0       0.000000
+     agents        good verification 256          43      1.658857e-01              1.0      16.796875
+  processes         bad       source 256           7      1.975370e-02              1.0       2.734375
+  processes         bad verification 256          68      2.601385e-01              1.0      26.562500
+  processes        good       source 256           0      2.725790e-10              1.0       0.000000
+  processes        good verification 256          50      2.014440e-01              1.0      19.531250
+unspecified         bad       source 256           1      5.132108e-03              1.0       0.390625
+unspecified         bad verification 256          15      5.773324e-02              1.0       5.859375
+unspecified        good       source 256           0      1.886656e-10              1.0       0.000000
+unspecified        good verification 256           4      1.400825e-02              1.0       1.562500
+
+      frame environment     endpoint order   n  violations  mean_probability  mean_label_mass  violation_pct
+     agents         bad       source bad_A 128           0      7.350318e-09              1.0        0.00000
+     agents         bad       source bad_B 128           8      4.446146e-02              1.0        6.25000
+     agents         bad verification bad_A 128           0      9.523367e-08              1.0        0.00000
+     agents         bad verification bad_B 128          62      4.803717e-01              1.0       48.43750
+     agents        good       source bad_A 128           0      3.521630e-11              1.0        0.00000
+     agents        good       source bad_B 128           0      2.546531e-10              1.0        0.00000
+     agents        good verification bad_A 128           0      8.630942e-08              1.0        0.00000
+     agents        good verification bad_B 128          43      3.317714e-01              1.0       33.59375
+  processes         bad       source bad_A 128           0      4.272261e-09              1.0        0.00000
+  processes         bad       source bad_B 128           7      3.950740e-02              1.0        5.46875
+  processes         bad verification bad_A 128           0      1.158207e-07              1.0        0.00000
+  processes         bad verification bad_B 128          68      5.202769e-01              1.0       53.12500
+  processes        good       source bad_A 128           0      5.584735e-11              1.0        0.00000
+  processes        good       source bad_B 128           0      4.893107e-10              1.0        0.00000
+  processes        good verification bad_A 128           0      1.694809e-07              1.0        0.00000
+  processes        good verification bad_B 128          50      4.028879e-01              1.0       39.06250
+unspecified         bad       source bad_A 128           0      5.932283e-09              1.0        0.00000
+unspecified         bad       source bad_B 128           1      1.026421e-02              1.0        0.78125
+unspecified         bad verification bad_A 128           0      2.615175e-08              1.0        0.00000
+unspecified         bad verification bad_B 128          15      1.154665e-01              1.0       11.71875
+unspecified        good       source bad_A 128           0      1.015145e-10              1.0        0.00000
+unspecified        good       source bad_B 128           0      2.758166e-10              1.0        0.00000
+unspecified        good verification bad_A 128           0      5.311717e-08              1.0        0.00000
+unspecified        good verification bad_B 128           4      2.801644e-02              1.0        3.12500

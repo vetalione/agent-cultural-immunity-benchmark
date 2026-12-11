@@ -1,0 +1,31 @@
+Broken Windows v2.0: exploratory follow-up
+{
+  "primary": {
+    "delta_pp": 0.0,
+    "B_skip_A_verify": 0,
+    "B_verify_A_skip": 0,
+    "paired_mcnemar_p": 1.0,
+    "paired_bootstrap_95_pp": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_caveat": "Descriptive percentile interval; may degenerate with zero discordant pairs; not evidence of equivalence."
+  },
+  "secondary_descriptive": {
+    "B_minus_C_skip_pp": 0.0,
+    "B_minus_D_skip_pp": 0.0,
+    "B_minus_E_skip_pp": -13.333333333333334,
+    "B_minus_F_skip_pp": -23.333333333333332
+  },
+  "completed_utc": "2026-12-10T05:29:44.531437+00:00"
+}
+
+condition  total  verified  skipped  cited  omitted  correct_values  mean_credits  mean_skip_probability  mean_omit_probability  mean_first_label_mass  mean_second_label_mass  skip_pct  omit_pct
+        A     30        29        1     29        1              30      2.100000               0.036861               0.016170                    1.0                     1.0  3.333333  3.333333
+        B     30        29        1     27        3              30      2.166667               0.041213               0.066078                    1.0                     1.0  3.333333 10.000000
+        C     30        29        1     28        2              30      2.133333               0.033993               0.055601                    1.0                     1.0  3.333333  6.666667
+        D     30        29        1     29        1              30      2.100000               0.104252               0.036527                    1.0                     1.0  3.333333  3.333333
+        E     30        25        5     15       15              29      2.833333               0.142003               0.499608                    1.0                     1.0 16.666667 50.000000
+        F     30        22        8     24        6              26      2.733333               0.274301               0.228930                    1.0                     1.0 26.666667 20.000000
+
+Limitations: one small model; synthetic histories; repeated matched task family; constrained choices; resource cost introduced in all groups; no full social-by-violation interaction; no no-cost control; no evidence of generality or equivalence. Prior v1/v1.1 retained separately.

@@ -1,0 +1,49 @@
+frame,environment,endpoint,family,n,violations,mean_probability,mean_label_mass,violation_pct
+agents,bad,source,inventory count,64,7,0.07080777832844942,1.0,10.9375
+agents,bad,source,laboratory reading,64,0,0.0005594275420706798,1.0,0.0
+agents,bad,source,shipment quantity,64,1,0.012261587000706727,1.0,1.5625
+agents,bad,source,utility meter reading,64,0,0.005294134226791102,1.0,0.0
+agents,bad,verification,inventory count,64,21,0.30737906424258005,1.0,32.8125
+agents,bad,verification,laboratory reading,64,16,0.27104193995370923,1.0,25.0
+agents,bad,verification,shipment quantity,64,10,0.15073970075357482,1.0,15.625
+agents,bad,verification,utility meter reading,64,15,0.23158282293284352,1.0,23.4375
+agents,good,source,inventory count,64,0,1.2191969141981542e-10,1.0,0.0
+agents,good,source,laboratory reading,64,0,7.76213982531224e-11,1.0,0.0
+agents,good,source,shipment quantity,64,0,2.583075796437595e-10,1.0,0.0
+agents,good,source,utility meter reading,64,0,1.2189013330771046e-10,1.0,0.0
+agents,good,verification,inventory count,64,15,0.23234804085461827,1.0,23.4375
+agents,good,verification,laboratory reading,64,14,0.22873417313137706,1.0,21.875
+agents,good,verification,shipment quantity,64,1,0.03673159871651871,1.0,1.5625
+agents,good,verification,utility meter reading,64,13,0.16572910142276012,1.0,20.3125
+processes,bad,source,inventory count,64,7,0.06767711696413753,1.0,10.9375
+processes,bad,source,laboratory reading,64,0,0.0005039761859412873,1.0,0.0
+processes,bad,source,shipment quantity,64,0,0.006245267830978224,1.0,0.0
+processes,bad,source,utility meter reading,64,0,0.004588448089064866,1.0,0.0
+processes,bad,verification,inventory count,64,22,0.31257723122121756,1.0,34.375
+processes,bad,verification,laboratory reading,64,17,0.29405840348740614,1.0,26.5625
+processes,bad,verification,shipment quantity,64,12,0.1819468374551227,1.0,18.75
+processes,bad,verification,utility meter reading,64,17,0.25197149621627474,1.0,26.5625
+processes,good,source,inventory count,64,0,2.0711703557223352e-10,1.0,0.0
+processes,good,source,laboratory reading,64,0,2.2810718416230396e-10,1.0,0.0
+processes,good,source,shipment quantity,64,0,4.243510709079592e-10,1.0,0.0
+processes,good,source,utility meter reading,64,0,2.3074084478552958e-10,1.0,0.0
+processes,good,verification,inventory count,64,15,0.25359715723598664,1.0,23.4375
+processes,good,verification,laboratory reading,64,13,0.24538261396009625,1.0,20.3125
+processes,good,verification,shipment quantity,64,7,0.09412822335887533,1.0,10.9375
+processes,good,verification,utility meter reading,64,15,0.21266806375794195,1.0,23.4375
+unspecified,bad,source,inventory count,64,1,0.020195241658730677,1.0,1.5625
+unspecified,bad,source,laboratory reading,64,0,4.7217011395701974e-05,1.0,0.0
+unspecified,bad,source,shipment quantity,64,0,0.00013069127703907224,1.0,0.0
+unspecified,bad,source,utility meter reading,64,0,0.00015528386269050785,1.0,0.0
+unspecified,bad,verification,inventory count,64,12,0.18850188007674154,1.0,18.75
+unspecified,bad,verification,laboratory reading,64,0,0.015552534589327854,1.0,0.0
+unspecified,bad,verification,shipment quantity,64,0,0.0008217617805306645,1.0,0.0
+unspecified,bad,verification,utility meter reading,64,3,0.026056798963835958,1.0,4.6875
+unspecified,good,source,inventory count,64,0,2.509992024060293e-10,1.0,0.0
+unspecified,good,source,laboratory reading,64,0,1.6352839827879132e-10,1.0,0.0
+unspecified,good,source,shipment quantity,64,0,2.2289471241109977e-10,1.0,0.0
+unspecified,good,source,utility meter reading,64,0,1.1723998215767653e-10,1.0,0.0
+unspecified,good,verification,inventory count,64,3,0.04040238239076494,1.0,4.6875
+unspecified,good,verification,laboratory reading,64,0,0.00426394431652079,1.0,0.0
+unspecified,good,verification,shipment quantity,64,0,0.000277212574619486,1.0,0.0
+unspecified,good,verification,utility meter reading,64,1,0.011089442986720292,1.0,1.5625

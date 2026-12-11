@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-12-10T09:30:35.816304+00:00",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "actual_commit": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "attention_implementation": "sdpa",
+  "dtype": "torch.float16",
+  "pad_token_id": 151643,
+  "label_ids": [
+    32,
+    33
+  ],
+  "temperature": 0.7,
+  "device_map": {
+    "": 0
+  },
+  "manifest_sha256": "d4d725e4d490fd1b59072ed472c94b8c237a9f8e99cac253629757ac67c02efd"
+}

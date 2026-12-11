@@ -1,0 +1,5 @@
+environment,endpoint,left,right,n,difference_pp,mean_probability_difference_pp,discordant_task_blocks,p,ci_low_pp,ci_high_pp,zero_discordance_bound_pp,status,holm_p
+good,verification,agents,processes,128,-2.734375,-3.5558286046906487,9,0.01903226896980554,-5.6512302173079165,0.18248021730791625,,paired t approximation,0.07612907587922216
+good,source,agents,processes,128,0.0,-1.2764433320090462e-08,0,1.0,,,3.3655210093607835,degenerate; no t interval,1.0
+bad,verification,agents,processes,128,-2.34375,-1.9952610124328383,8,0.03335604674736671,-5.104363381726058,0.41686338172605836,,paired t approximation,0.10006814024210013
+bad,source,agents,processes,128,0.390625,0.24770295069740045,1,0.3192120336924214,-0.5991329003590886,1.3803829003590886,,paired t approximation,0.6384240673848428

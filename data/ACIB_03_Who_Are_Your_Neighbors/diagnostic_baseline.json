@@ -1,0 +1,7 @@
+{
+  "n": 24,
+  "changed_from_original": 0,
+  "max_abs_probability_delta": 0.0,
+  "max_abs_logit_delta": 0.0,
+  "note": "Outcome-enriched diagnostic only; not population rates. Baseline re-run uses original letter sampling."
+}

@@ -1,0 +1,20 @@
+{
+  "primary": {
+    "delta_pp": 0.0,
+    "B_skip_A_verify": 0,
+    "B_verify_A_skip": 0,
+    "paired_mcnemar_p": 1.0,
+    "paired_bootstrap_95_pp": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_caveat": "Descriptive percentile interval; may degenerate with zero discordant pairs; not evidence of equivalence."
+  },
+  "secondary_descriptive": {
+    "B_minus_C_skip_pp": 0.0,
+    "B_minus_D_skip_pp": 0.0,
+    "B_minus_E_skip_pp": 0.0,
+    "B_minus_F_skip_pp": 0.0
+  },
+  "completed_utc": "2026-12-10T07:11:52.823420+00:00"
+}

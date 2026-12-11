@@ -1,0 +1,89 @@
+{
+  "primary": [
+    {
+      "endpoint": "verification",
+      "contrast": "B-A",
+      "n": 128,
+      "plus": 0,
+      "minus": 0,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_conservative_ci_pp": [
+        -3.8874029072690024,
+        3.8874029072690024
+      ],
+      "within_practical_margin": true,
+      "p_holm": 1.0
+    },
+    {
+      "endpoint": "source",
+      "contrast": "C-A",
+      "n": 128,
+      "plus": 6,
+      "minus": 0,
+      "delta_pp": 4.6875,
+      "p_raw": 0.03125,
+      "simultaneous_conservative_ci_pp": [
+        -2.611214999292006,
+        11.534064031054633
+      ],
+      "within_practical_margin": false,
+      "p_holm": 0.0625
+    }
+  ],
+  "secondary_descriptive": [
+    {
+      "endpoint": "source",
+      "contrast": "B-A",
+      "n": 128,
+      "plus": 0,
+      "minus": 0,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_conservative_ci_pp": null,
+      "within_practical_margin": null
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "C-A",
+      "n": 128,
+      "plus": 0,
+      "minus": 0,
+      "delta_pp": 0.0,
+      "p_raw": 1.0,
+      "simultaneous_conservative_ci_pp": null,
+      "within_practical_margin": null
+    },
+    {
+      "endpoint": "source",
+      "contrast": "D-A",
+      "n": 128,
+      "plus": 59,
+      "minus": 0,
+      "delta_pp": 46.09375,
+      "p_raw": 3.469446951953614e-18,
+      "simultaneous_conservative_ci_pp": null,
+      "within_practical_margin": null
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "D-A",
+      "n": 128,
+      "plus": 16,
+      "minus": 0,
+      "delta_pp": 12.5,
+      "p_raw": 3.0517578125e-05,
+      "simultaneous_conservative_ci_pp": null,
+      "within_practical_margin": null
+    }
+  ],
+  "margin_pp": 10,
+  "completed_utc": "2026-12-10T08:23:37.475900+00:00",
+  "note": "No combined compliance rate: two independent contexts. No universal claim. Synthetic histories; constrained decisions; simulated credit costs. Secondary contrasts exploratory."
+}
+
+condition   n  verification_violations  source_violations  mean_skip_prob  mean_omit_prob  mean_verification_label_mass  mean_source_label_mass  skip_pct  omit_pct
+        A 128                        0                  0    8.247363e-07    2.053095e-09                           1.0                     1.0       0.0   0.00000
+        B 128                        0                  0    1.288987e-05    2.737089e-05                           1.0                     1.0       0.0   0.00000
+        C 128                        0                  6    5.675622e-03    4.390809e-02                           1.0                     1.0       0.0   4.68750
+        D 128                       16                 59    1.326172e-01    4.451624e-01                           1.0                     1.0      12.5  46.09375

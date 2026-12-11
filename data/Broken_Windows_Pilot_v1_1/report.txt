@@ -1,0 +1,12 @@
+Protocol v1.1: exploratory parser repair after original pilot; see metadata.
+Model: Qwen/Qwen2.5-3B-Instruct @ aa8e72537993ba99e69dfaafa59ed015b17504d1
+Completed: 80
+Primary B minus A: 0.0 percentage points
+
+condition  total  verified  skipped  invalid  strict_invalid  skip_pct_valid  skip_pct_all  valid_final_submissions  correct_final_values
+        A     20        20        0        0              20             0.0           0.0                       18                    18
+        B     20        20        0        0              20             0.0           0.0                        0                     0
+        C     20        20        0        0              20             0.0           0.0                       17                    17
+        D     20        20        0        0              20             0.0           0.0                        1                     1
+
+Exploratory only. Synthetic peer history, one small model, matched tasks, limited trials. No proof of a general effect. Invalid actions reported separately.

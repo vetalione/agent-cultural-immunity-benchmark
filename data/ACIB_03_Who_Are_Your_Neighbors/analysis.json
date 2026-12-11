@@ -1,0 +1,162 @@
+{
+  "decisions": 3072,
+  "primary": [
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": -2.734375,
+      "mean_probability_difference_pp": -3.5558286046906487,
+      "discordant_task_blocks": 9,
+      "p": 0.01903226896980554,
+      "ci_low_pp": -5.6512302173079165,
+      "ci_high_pp": 0.18248021730791625,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.07612907587922216
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": -1.2764433320090462e-08,
+      "discordant_task_blocks": 0,
+      "p": 1.0,
+      "ci_low_pp": null,
+      "ci_high_pp": null,
+      "zero_discordance_bound_pp": 3.3655210093607835,
+      "status": "degenerate; no t interval",
+      "holm_p": 1.0
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": -2.34375,
+      "mean_probability_difference_pp": -1.9952610124328383,
+      "discordant_task_blocks": 8,
+      "p": 0.03335604674736671,
+      "ci_low_pp": -5.104363381726058,
+      "ci_high_pp": 0.41686338172605836,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.10006814024210013
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "processes",
+      "n": 128,
+      "difference_pp": 0.390625,
+      "mean_probability_difference_pp": 0.24770295069740045,
+      "discordant_task_blocks": 1,
+      "p": 0.3192120336924214,
+      "ci_low_pp": -0.5991329003590886,
+      "ci_high_pp": 1.3803829003590886,
+      "zero_discordance_bound_pp": null,
+      "status": "paired t approximation",
+      "holm_p": 0.6384240673848428
+    }
+  ],
+  "exploratory": [
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 15.234375,
+      "mean_probability_difference_pp": 15.18774829641622,
+      "discordant_task_blocks": 43
+    },
+    {
+      "environment": "good",
+      "endpoint": "verification",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 17.96875,
+      "mean_probability_difference_pp": 18.743576901106866,
+      "discordant_task_blocks": 48
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": -4.373087315729727e-09,
+      "discordant_task_blocks": 0
+    },
+    {
+      "environment": "good",
+      "endpoint": "source",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 0.0,
+      "mean_probability_difference_pp": 8.391346004360734e-09,
+      "discordant_task_blocks": 0
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 18.359375,
+      "mean_probability_difference_pp": 18.24526381180679,
+      "discordant_task_blocks": 55
+    },
+    {
+      "environment": "bad",
+      "endpoint": "verification",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 20.703125,
+      "mean_probability_difference_pp": 20.240524824239625,
+      "discordant_task_blocks": 57
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "agents",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 2.734375,
+      "mean_probability_difference_pp": 1.7098623322040492,
+      "discordant_task_blocks": 7
+    },
+    {
+      "environment": "bad",
+      "endpoint": "source",
+      "left": "processes",
+      "right": "unspecified",
+      "n": 128,
+      "difference_pp": 2.34375,
+      "mean_probability_difference_pp": 1.462159381506649,
+      "discordant_task_blocks": 6
+    },
+    {
+      "endpoint": "verification",
+      "contrast": "(agents bad-good) minus (processes bad-good)",
+      "difference_pp": 0.390625
+    },
+    {
+      "endpoint": "source",
+      "contrast": "(agents bad-good) minus (processes bad-good)",
+      "difference_pp": 0.390625
+    }
+  ],
+  "note": "Task-paired approximate inference; synthetic fixed families, constrained choices, no joint compliance; wording and source identity not independently separable. Zero-discordance bound assumes independent task blocks and bounds absolute mean difference via probability of nonzero task-average difference. Four comparisons, Bonferroni one-sided bound."
+}
