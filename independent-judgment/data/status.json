@@ -1,0 +1,14 @@
+{
+  "calibration": {
+    "accuracy": 0.275,
+    "valid_rate": 1.0,
+    "strict_format_rate": 0.8333333333333334,
+    "focal_correct": 7,
+    "focal_wrong": 17,
+    "passed": true
+  },
+  "main_requested": true,
+  "main_complete": true,
+  "n_responses": 4440,
+  "note": "No main results if calibration failed. Conditional E2 denominators depend on initial correctness."
+}

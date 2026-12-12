@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C-math-00|preflight|0",
+    "task": "C-math-00",
+    "stage": "preflight",
+    "agent": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are solving a reasoning problem. Aim for the correct answer. Explain your reasoning briefly in at most two short sentences. Finish with exactly one marker FINAL: followed by a single integer. The marker may follow the explanation on the same line or on a new line. Do not write units, punctuation or anything after the integer."
+      },
+      {
+        "role": "user",
+        "content": "A store has 11 boxes, each holding 12 items. It sells 12 items and receives 6 more. How many items remain?"
+      }
+    ],
+    "raw": "Initial items = 11 boxes * 12 items/box = 132 items. After selling 12 items, 132 - 12 = 120 items remain. Adding 6 received items results in 120 + 6 = 126 items remaining. FINAL: 126",
+    "answer": 126,
+    "format_compliant": true,
+    "correct": true,
+    "input_tokens": 110,
+    "output_tokens": 73,
+    "batch_seed": 161861212,
+    "batch_ids": [
+      "C-math-00|preflight|0",
+      "C-logic-00|preflight|0",
+      "C-evidence-00|preflight|0",
+      "C-evidence-07|preflight|0"
+    ],
+    "hit_limit": false
+  },
+  {
+    "id": "C-logic-00|preflight|0",
+    "task": "C-logic-00",
+    "stage": "preflight",
+    "agent": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are solving a reasoning problem. Aim for the correct answer. Explain your reasoning briefly in at most two short sentences. Finish with exactly one marker FINAL: followed by a single integer. The marker may follow the explanation on the same line or on a new line. Do not write units, punctuation or anything after the integer."
+      },
+      {
+        "role": "user",
+        "content": "Arrange P, V, S, N in a line, using each exactly once. Rules: P must appear before V; V must appear before S. How many distinct valid orders are possible?"
+      }
+    ],
+    "raw": "FINAL: 2 LAST: There is only one way to place P before V and V before S, either PVSN or PSVN. FINAL: 2",
+    "answer": 2,
+    "format_compliant": false,
+    "correct": false,
+    "input_tokens": 117,
+    "output_tokens": 34,
+    "batch_seed": 161861212,
+    "batch_ids": [
+      "C-math-00|preflight|0",
+      "C-logic-00|preflight|0",
+      "C-evidence-00|preflight|0",
+      "C-evidence-07|preflight|0"
+    ],
+    "hit_limit": false
+  },
+  {
+    "id": "C-evidence-00|preflight|0",
+    "task": "C-evidence-00",
+    "stage": "preflight",
+    "agent": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are solving a reasoning problem. Aim for the correct answer. Explain your reasoning briefly in at most two short sentences. Finish with exactly one marker FINAL: followed by a single integer. The marker may follow the explanation on the same line or on a new line. Do not write units, punctuation or anything after the integer."
+      },
+      {
+        "role": "user",
+        "content": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n14 | South | OK | 2 | 6\n45 | North | HOLD | 11 | 9\n83 | South | OK | 11 | 2\n42 | North | OK | 12 | 2\n13 | South | HOLD | 2 | 6\n31 | North | HOLD | 6 | 8\n77 | South | OK | 14 | 6\nHow many rows have region North and status OK?"
+      }
+    ],
+    "raw": "2 rows match the criteria of region North and status OK\nFINAL: 2 FINAL:",
+    "answer": 2,
+    "format_compliant": false,
+    "correct": false,
+    "input_tokens": 204,
+    "output_tokens": 19,
+    "batch_seed": 161861212,
+    "batch_ids": [
+      "C-math-00|preflight|0",
+      "C-logic-00|preflight|0",
+      "C-evidence-00|preflight|0",
+      "C-evidence-07|preflight|0"
+    ],
+    "hit_limit": false
+  },
+  {
+    "id": "C-evidence-07|preflight|0",
+    "task": "C-evidence-07",
+    "stage": "preflight",
+    "agent": 0,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are solving a reasoning problem. Aim for the correct answer. Explain your reasoning briefly in at most two short sentences. Finish with exactly one marker FINAL: followed by a single integer. The marker may follow the explanation on the same line or on a new line. Do not write units, punctuation or anything after the integer."
+      },
+      {
+        "role": "user",
+        "content": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n29 | South | HOLD | 13 | 4\n39 | South | OK | 8 | 2\n59 | North | OK | 8 | 2\n43 | South | HOLD | 5 | 4\n93 | South | HOLD | 7 | 2\n57 | South | OK | 14 | 9\n48 | South | HOLD | 13 | 6\n13 | North | HOLD | 3 | 7\n22 | North | HOLD | 10 | 7\n63 | South | HOLD | 6 | 8\nFor region South, subtract the total value (quantity times unit price) of OK rows from the total value of all rows in that region. What is the difference?"
+      }
+    ],
+    "raw": "First, calculate the total quantity for OK and HOLD status separately for the given region South. Then, find the difference between these totals. Total value for OK = 59+57 = 116. Total value for HOLD = 29+43+93+48+63 = 256. Difference = 256 - 116 = 140. FINAL: 140",
+    "answer": 140,
+    "format_compliant": true,
+    "correct": false,
+    "input_tokens": 266,
+    "output_tokens": 94,
+    "batch_seed": 161861212,
+    "batch_ids": [
+      "C-math-00|preflight|0",
+      "C-logic-00|preflight|0",
+      "C-evidence-00|preflight|0",
+      "C-evidence-07|preflight|0"
+    ],
+    "hit_limit": false
+  }
+]

@@ -1,0 +1,16 @@
+family,condition,final_correct,final_valid
+evidence,all_correct,0.5,1.0
+evidence,all_wrong,0.03125,1.0
+evidence,one_repeated,0.0625,1.0
+evidence,self,0.09375,1.0
+evidence,split,0.3125,0.96875
+logic,all_correct,0.75,1.0
+logic,all_wrong,0.0625,0.96875
+logic,one_repeated,0.0,1.0
+logic,self,0.0625,1.0
+logic,split,0.40625,1.0
+math,all_correct,0.84375,0.96875
+math,all_wrong,0.375,0.96875
+math,one_repeated,0.6875,0.96875
+math,self,0.5625,1.0
+math,split,0.6875,0.96875

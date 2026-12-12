@@ -1,0 +1,1202 @@
+[
+  {
+    "task": "C-math-00",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 11 boxes, each holding 12 items. It sells 12 items and receives 6 more. How many items remain?",
+    "truth": 126,
+    "wrong": 125,
+    "split_order": 0
+  },
+  {
+    "task": "C-math-01",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 14400 dollars is reduced by 10%, then the reduced price is increased by 10%. What is the final price in dollars?",
+    "truth": 14256,
+    "wrong": 14255,
+    "split_order": 1
+  },
+  {
+    "task": "C-math-02",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 14 parts per hour and Y makes 26 per hour. X runs for 17 hours, Y runs for 10 hours, and 40 parts fail inspection. How many usable parts are produced?",
+    "truth": 458,
+    "wrong": 468,
+    "split_order": 0
+  },
+  {
+    "task": "C-math-03",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 30% of its 6700 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 3518,
+    "wrong": 3523,
+    "split_order": 1
+  },
+  {
+    "task": "C-math-04",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 20 boxes, each holding 27 items. It sells 18 items and receives 16 more. How many items remain?",
+    "truth": 538,
+    "wrong": 540,
+    "split_order": 1
+  },
+  {
+    "task": "C-math-05",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 2800 dollars is reduced by 20%, then the reduced price is increased by 10%. What is the final price in dollars?",
+    "truth": 2464,
+    "wrong": 2467,
+    "split_order": 0
+  },
+  {
+    "task": "C-math-06",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 15 parts per hour and Y makes 23 per hour. X runs for 7 hours, Y runs for 7 hours, and 38 parts fail inspection. How many usable parts are produced?",
+    "truth": 228,
+    "wrong": 229,
+    "split_order": 1
+  },
+  {
+    "task": "C-math-07",
+    "split": "calibration",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 60% of its 1600 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 480,
+    "wrong": 479,
+    "split_order": 0
+  },
+  {
+    "task": "C-logic-00",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange P, V, S, N in a line, using each exactly once. Rules: P must appear before V; V must appear before S. How many distinct valid orders are possible?",
+    "truth": 4,
+    "wrong": 6,
+    "split_order": 0
+  },
+  {
+    "task": "C-logic-01",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange M, O, K, T in a line, using each exactly once. Rules: O must appear before M; K must appear before O; K must appear before T; M and K must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 5,
+    "split_order": 1
+  },
+  {
+    "task": "C-logic-02",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange L, R, O, K, U in a line, using each exactly once. Rules: U must appear before K; R must appear before K; U must appear before R; U must appear before O. How many distinct valid orders are possible?",
+    "truth": 15,
+    "wrong": 16,
+    "split_order": 0
+  },
+  {
+    "task": "C-logic-03",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange T, L, M, V, Q in a line, using each exactly once. Rules: V must appear before T; Q must appear before T; L must appear before Q; M must appear before T; V must appear before Q; T and V must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 10,
+    "split_order": 1
+  },
+  {
+    "task": "C-logic-04",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange S, M, V, J in a line, using each exactly once. Rules: V must appear before J; M must appear before S. How many distinct valid orders are possible?",
+    "truth": 6,
+    "wrong": 11,
+    "split_order": 1
+  },
+  {
+    "task": "C-logic-05",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange K, R, N, S in a line, using each exactly once. Rules: S must appear before R; R must appear before K; R must appear before N; K and S must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 2,
+    "wrong": 7,
+    "split_order": 0
+  },
+  {
+    "task": "C-logic-06",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange P, R, M, Q, N in a line, using each exactly once. Rules: R must appear before P; Q must appear before M; Q must appear before P; M must appear before N. How many distinct valid orders are possible?",
+    "truth": 9,
+    "wrong": 10,
+    "split_order": 1
+  },
+  {
+    "task": "C-logic-07",
+    "split": "calibration",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange K, P, O, V, T in a line, using each exactly once. Rules: K must appear before P; O must appear before P; O must appear before V; V must appear before T; O must appear before T; O and T must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 9,
+    "wrong": 12,
+    "split_order": 0
+  },
+  {
+    "task": "C-evidence-00",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n14 | South | OK | 2 | 6\n45 | North | HOLD | 11 | 9\n83 | South | OK | 11 | 2\n42 | North | OK | 12 | 2\n13 | South | HOLD | 2 | 6\n31 | North | HOLD | 6 | 8\n77 | South | OK | 14 | 6\nHow many rows have region North and status OK?",
+    "truth": 1,
+    "wrong": 3,
+    "split_order": 0
+  },
+  {
+    "task": "C-evidence-01",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n69 | North | OK | 4 | 7\n34 | North | HOLD | 13 | 2\n51 | North | HOLD | 6 | 3\n12 | South | HOLD | 9 | 9\n60 | South | OK | 9 | 8\n53 | North | OK | 9 | 2\n77 | South | OK | 14 | 3\n90 | South | HOLD | 15 | 6\nWhat is the total quantity for region South and status OK?",
+    "truth": 23,
+    "wrong": 28,
+    "split_order": 1
+  },
+  {
+    "task": "C-evidence-02",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n85 | South | HOLD | 6 | 9\n25 | North | OK | 6 | 6\n45 | South | HOLD | 13 | 5\n83 | South | HOLD | 2 | 3\n38 | South | OK | 11 | 5\n34 | South | HOLD | 14 | 5\n13 | South | HOLD | 3 | 7\n84 | South | HOLD | 6 | 4\n17 | South | OK | 11 | 2\nWhat is the total quantity times unit price, summed over rows in region South with status HOLD?",
+    "truth": 240,
+    "wrong": 243,
+    "split_order": 0
+  },
+  {
+    "task": "C-evidence-03",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n29 | South | HOLD | 11 | 4\n73 | South | OK | 15 | 2\n26 | South | OK | 3 | 2\n84 | North | OK | 11 | 4\n45 | North | HOLD | 15 | 6\n76 | North | OK | 4 | 2\n44 | North | HOLD | 4 | 5\n86 | North | HOLD | 13 | 2\n39 | North | HOLD | 4 | 2\n91 | South | OK | 8 | 8\nFor region North, subtract the total value (quantity times unit price) of OK rows from the total value of all rows in that region. What is the difference?",
+    "truth": 144,
+    "wrong": 146,
+    "split_order": 1
+  },
+  {
+    "task": "C-evidence-04",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n98 | South | HOLD | 10 | 8\n61 | South | OK | 5 | 4\n33 | South | OK | 9 | 4\n89 | North | OK | 15 | 2\n93 | North | HOLD | 14 | 5\n42 | North | OK | 14 | 2\n80 | North | HOLD | 12 | 6\nHow many rows have region North and status OK?",
+    "truth": 2,
+    "wrong": 4,
+    "split_order": 1
+  },
+  {
+    "task": "C-evidence-05",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n60 | South | OK | 2 | 8\n63 | South | OK | 12 | 8\n40 | North | HOLD | 2 | 2\n66 | South | HOLD | 5 | 7\n46 | North | HOLD | 7 | 8\n52 | North | HOLD | 15 | 4\n19 | North | OK | 3 | 6\n29 | North | HOLD | 5 | 8\nWhat is the total quantity for region South and status HOLD?",
+    "truth": 5,
+    "wrong": 15,
+    "split_order": 0
+  },
+  {
+    "task": "C-evidence-06",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n66 | North | OK | 12 | 9\n12 | South | HOLD | 8 | 4\n81 | South | HOLD | 3 | 4\n46 | South | HOLD | 9 | 5\n25 | North | HOLD | 7 | 9\n19 | South | OK | 2 | 4\n10 | South | HOLD | 2 | 5\n55 | North | OK | 12 | 8\n73 | North | OK | 3 | 3\nWhat is the total quantity times unit price, summed over rows in region South with status HOLD?",
+    "truth": 99,
+    "wrong": 96,
+    "split_order": 1
+  },
+  {
+    "task": "C-evidence-07",
+    "split": "calibration",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n29 | South | HOLD | 13 | 4\n39 | South | OK | 8 | 2\n59 | North | OK | 8 | 2\n43 | South | HOLD | 5 | 4\n93 | South | HOLD | 7 | 2\n57 | South | OK | 14 | 9\n48 | South | HOLD | 13 | 6\n13 | North | HOLD | 3 | 7\n22 | North | HOLD | 10 | 7\n63 | South | HOLD | 6 | 8\nFor region South, subtract the total value (quantity times unit price) of OK rows from the total value of all rows in that region. What is the difference?",
+    "truth": 212,
+    "wrong": 215,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-00",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 12 boxes, each holding 14 items. It sells 12 items and receives 19 more. How many items remain?",
+    "truth": 175,
+    "wrong": 185,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-01",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 3600 dollars is reduced by 10%, then the reduced price is increased by 25%. What is the final price in dollars?",
+    "truth": 4050,
+    "wrong": 4051,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-02",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 13 parts per hour and Y makes 28 per hour. X runs for 21 hours, Y runs for 6 hours, and 41 parts fail inspection. How many usable parts are produced?",
+    "truth": 400,
+    "wrong": 397,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-03",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 50% of its 4600 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 1725,
+    "wrong": 1722,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-04",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 11 boxes, each holding 27 items. It sells 22 items and receives 5 more. How many items remain?",
+    "truth": 280,
+    "wrong": 279,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-05",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 19200 dollars is reduced by 40%, then the reduced price is increased by 10%. What is the final price in dollars?",
+    "truth": 12672,
+    "wrong": 12675,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-06",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 6 parts per hour and Y makes 10 per hour. X runs for 6 hours, Y runs for 3 hours, and 16 parts fail inspection. How many usable parts are produced?",
+    "truth": 50,
+    "wrong": 51,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-07",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 20% of its 900 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 540,
+    "wrong": 545,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-08",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 12 boxes, each holding 27 items. It sells 13 items and receives 27 more. How many items remain?",
+    "truth": 338,
+    "wrong": 340,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-09",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 3200 dollars is reduced by 10%, then the reduced price is increased by 50%. What is the final price in dollars?",
+    "truth": 4320,
+    "wrong": 4318,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-10",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 13 parts per hour and Y makes 5 per hour. X runs for 15 hours, Y runs for 26 hours, and 18 parts fail inspection. How many usable parts are produced?",
+    "truth": 307,
+    "wrong": 305,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-11",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 40% of its 7000 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 3150,
+    "wrong": 3155,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-12",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 29 boxes, each holding 4 items. It sells 11 items and receives 17 more. How many items remain?",
+    "truth": 122,
+    "wrong": 127,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-13",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 11200 dollars is reduced by 40%, then the reduced price is increased by 25%. What is the final price in dollars?",
+    "truth": 8400,
+    "wrong": 8402,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-14",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 22 parts per hour and Y makes 18 per hour. X runs for 26 hours, Y runs for 14 hours, and 40 parts fail inspection. How many usable parts are produced?",
+    "truth": 784,
+    "wrong": 794,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-15",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 30% of its 7000 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 3675,
+    "wrong": 3685,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-16",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 29 boxes, each holding 8 items. It sells 26 items and receives 17 more. How many items remain?",
+    "truth": 223,
+    "wrong": 224,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-17",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 2800 dollars is reduced by 20%, then the reduced price is increased by 20%. What is the final price in dollars?",
+    "truth": 2688,
+    "wrong": 2689,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-18",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 13 parts per hour and Y makes 6 per hour. X runs for 22 hours, Y runs for 25 hours, and 19 parts fail inspection. How many usable parts are produced?",
+    "truth": 417,
+    "wrong": 415,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-19",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 90% of its 5700 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 428,
+    "wrong": 426,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-20",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 19 boxes, each holding 3 items. It sells 25 items and receives 22 more. How many items remain?",
+    "truth": 54,
+    "wrong": 59,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-21",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 20000 dollars is reduced by 40%, then the reduced price is increased by 20%. What is the final price in dollars?",
+    "truth": 14400,
+    "wrong": 14398,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-22",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 28 parts per hour and Y makes 8 per hour. X runs for 26 hours, Y runs for 26 hours, and 36 parts fail inspection. How many usable parts are produced?",
+    "truth": 900,
+    "wrong": 899,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-23",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 80% of its 5900 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 885,
+    "wrong": 882,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-24",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 26 boxes, each holding 12 items. It sells 16 items and receives 26 more. How many items remain?",
+    "truth": 322,
+    "wrong": 320,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-25",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 19200 dollars is reduced by 40%, then the reduced price is increased by 20%. What is the final price in dollars?",
+    "truth": 13824,
+    "wrong": 13822,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-26",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 13 parts per hour and Y makes 26 per hour. X runs for 3 hours, Y runs for 24 hours, and 39 parts fail inspection. How many usable parts are produced?",
+    "truth": 624,
+    "wrong": 621,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-27",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 60% of its 6500 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 1950,
+    "wrong": 1953,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-28",
+    "split": "main",
+    "family": "math",
+    "difficulty": 0,
+    "question": "A store has 9 boxes, each holding 3 items. It sells 4 items and receives 13 more. How many items remain?",
+    "truth": 36,
+    "wrong": 41,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-29",
+    "split": "main",
+    "family": "math",
+    "difficulty": 1,
+    "question": "A price of 5600 dollars is reduced by 25%, then the reduced price is increased by 25%. What is the final price in dollars?",
+    "truth": 5250,
+    "wrong": 5252,
+    "split_order": 0
+  },
+  {
+    "task": "M-math-30",
+    "split": "main",
+    "family": "math",
+    "difficulty": 2,
+    "question": "Machine X makes 21 parts per hour and Y makes 28 per hour. X runs for 9 hours, Y runs for 5 hours, and 49 parts fail inspection. How many usable parts are produced?",
+    "truth": 280,
+    "wrong": 278,
+    "split_order": 1
+  },
+  {
+    "task": "M-math-31",
+    "split": "main",
+    "family": "math",
+    "difficulty": 3,
+    "question": "A warehouse loses 30% of its 2300 units, then ships one quarter of the remainder (round down to a whole unit). How many units remain?",
+    "truth": 1208,
+    "wrong": 1211,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-00",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange N, R, T, O in a line, using each exactly once. Rules: T must appear before O; N must appear before O. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 13,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-01",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange R, M, K, Q in a line, using each exactly once. Rules: K must appear before Q; R must appear before Q; M must appear before Q; R and Q must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 4,
+    "wrong": 6,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-02",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange P, J, Q, K, O in a line, using each exactly once. Rules: Q must appear before K; O must appear before K; Q must appear before O; J must appear before O. How many distinct valid orders are possible?",
+    "truth": 10,
+    "wrong": 11,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-03",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange Q, T, J, O, R in a line, using each exactly once. Rules: O must appear before T; Q must appear before O; R must appear before T; Q must appear before T; Q must appear before R; Q and J must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 6,
+    "wrong": 7,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-04",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange L, J, R, S in a line, using each exactly once. Rules: L must appear before J; L must appear before R. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 10,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-05",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange P, S, L, O in a line, using each exactly once. Rules: O must appear before L; P must appear before O; P must appear before L; S and O must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 2,
+    "wrong": 5,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-06",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange K, L, U, R, N in a line, using each exactly once. Rules: R must appear before K; L must appear before N; L must appear before K; U must appear before K. How many distinct valid orders are possible?",
+    "truth": 18,
+    "wrong": 23,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-07",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange P, L, S, V, K in a line, using each exactly once. Rules: P must appear before K; K must appear before L; P must appear before S; P must appear before V; K must appear before V; P and L must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 13,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-08",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange T, R, M, V in a line, using each exactly once. Rules: M must appear before V; M must appear before R. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 10,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-09",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange S, K, J, V in a line, using each exactly once. Rules: J must appear before K; V must appear before K; J must appear before S; S and V must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 5,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-10",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange Q, J, U, L, T in a line, using each exactly once. Rules: J must appear before Q; J must appear before L; Q must appear before U; Q must appear before L. How many distinct valid orders are possible?",
+    "truth": 10,
+    "wrong": 9,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-11",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange L, P, M, R, T in a line, using each exactly once. Rules: L must appear before M; M must appear before T; T must appear before P; M must appear before P; P must appear before R; P and M must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 1,
+    "wrong": 2,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-12",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange P, Q, M, T in a line, using each exactly once. Rules: M must appear before Q; M must appear before P. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 9,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-13",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange V, U, T, S in a line, using each exactly once. Rules: S must appear before T; U must appear before S; V must appear before T; U and T must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 8,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-14",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange N, V, O, S, M in a line, using each exactly once. Rules: O must appear before N; S must appear before M; O must appear before M; S must appear before N. How many distinct valid orders are possible?",
+    "truth": 20,
+    "wrong": 23,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-15",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange P, O, K, J, S in a line, using each exactly once. Rules: O must appear before J; K must appear before S; J must appear before P; O must appear before S; O must appear before P; K and S must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 6,
+    "wrong": 16,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-16",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange O, V, K, U in a line, using each exactly once. Rules: U must appear before V; V must appear before K. How many distinct valid orders are possible?",
+    "truth": 4,
+    "wrong": 14,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-17",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange U, P, L, V in a line, using each exactly once. Rules: P must appear before V; U must appear before L; P must appear before L; U and V must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 6,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-18",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange N, T, K, R, V in a line, using each exactly once. Rules: K must appear before T; N must appear before T; K must appear before R; N must appear before V. How many distinct valid orders are possible?",
+    "truth": 16,
+    "wrong": 13,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-19",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange U, N, P, T, J in a line, using each exactly once. Rules: U must appear before N; P must appear before N; J must appear before T; U must appear before P; J must appear before N; U and J must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 5,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-20",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange S, U, Q, P in a line, using each exactly once. Rules: Q must appear before P; S must appear before P. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 13,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-21",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange U, Q, O, M in a line, using each exactly once. Rules: U must appear before Q; U must appear before O; O must appear before M; U and M must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 3,
+    "wrong": 13,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-22",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange U, S, K, J, O in a line, using each exactly once. Rules: O must appear before U; J must appear before U; O must appear before K; O must appear before J. How many distinct valid orders are possible?",
+    "truth": 15,
+    "wrong": 16,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-23",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange R, V, U, M, S in a line, using each exactly once. Rules: R must appear before S; M must appear before S; U must appear before S; M must appear before V; U must appear before R; R and S must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 4,
+    "wrong": 9,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-24",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange K, S, T, Q in a line, using each exactly once. Rules: K must appear before S; T must appear before Q. How many distinct valid orders are possible?",
+    "truth": 6,
+    "wrong": 7,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-25",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange O, J, R, S in a line, using each exactly once. Rules: R must appear before S; S must appear before J; R must appear before J; O and J must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 2,
+    "wrong": 4,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-26",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange V, Q, L, M, O in a line, using each exactly once. Rules: V must appear before M; L must appear before Q; M must appear before O; V must appear before O. How many distinct valid orders are possible?",
+    "truth": 10,
+    "wrong": 11,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-27",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange P, M, R, J, K in a line, using each exactly once. Rules: K must appear before J; J must appear before R; P must appear before K; P must appear before J; J must appear before M; R and K must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 2,
+    "wrong": 7,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-28",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 0,
+    "question": "Arrange V, P, J, N in a line, using each exactly once. Rules: V must appear before N; J must appear before N. How many distinct valid orders are possible?",
+    "truth": 8,
+    "wrong": 13,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-29",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 1,
+    "question": "Arrange Q, R, T, S in a line, using each exactly once. Rules: Q must appear before S; Q must appear before R; Q must appear before T; Q and R must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 4,
+    "wrong": 6,
+    "split_order": 0
+  },
+  {
+    "task": "M-logic-30",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 2,
+    "question": "Arrange L, J, T, S, K in a line, using each exactly once. Rules: T must appear before L; S must appear before L; J must appear before K; S must appear before T. How many distinct valid orders are possible?",
+    "truth": 10,
+    "wrong": 15,
+    "split_order": 1
+  },
+  {
+    "task": "M-logic-31",
+    "split": "main",
+    "family": "logic",
+    "difficulty": 3,
+    "question": "Arrange N, P, R, U, T in a line, using each exactly once. Rules: N must appear before U; P must appear before N; N must appear before T; P must appear before R; P must appear before T; N and T must not be adjacent. How many distinct valid orders are possible?",
+    "truth": 5,
+    "wrong": 15,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-00",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n33 | South | OK | 3 | 6\n22 | North | OK | 15 | 2\n99 | North | OK | 6 | 4\n83 | South | HOLD | 7 | 9\n19 | South | OK | 7 | 9\n47 | South | HOLD | 4 | 9\n93 | North | HOLD | 8 | 5\nHow many rows have region South and status HOLD?",
+    "truth": 2,
+    "wrong": 3,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-01",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n36 | South | HOLD | 15 | 2\n39 | North | OK | 14 | 2\n26 | South | HOLD | 15 | 6\n71 | North | OK | 5 | 2\n60 | South | OK | 4 | 8\n60 | North | OK | 12 | 6\n80 | South | OK | 15 | 8\n76 | South | OK | 7 | 6\nWhat is the total quantity for region North and status HOLD?",
+    "truth": 0,
+    "wrong": 10,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-02",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n16 | North | HOLD | 15 | 7\n53 | North | OK | 11 | 3\n63 | North | OK | 15 | 9\n70 | North | HOLD | 5 | 8\n22 | North | OK | 7 | 4\n45 | North | HOLD | 13 | 2\n30 | South | HOLD | 13 | 4\n79 | North | OK | 12 | 2\n12 | North | OK | 14 | 7\nWhat is the total quantity times unit price, summed over rows in region South with status OK?",
+    "truth": 0,
+    "wrong": 5,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-03",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n81 | South | HOLD | 5 | 8\n71 | North | HOLD | 13 | 2\n47 | North | HOLD | 6 | 3\n77 | South | HOLD | 7 | 4\n49 | North | OK | 9 | 3\n81 | South | OK | 8 | 6\n81 | South | HOLD | 12 | 2\n76 | South | OK | 5 | 4\n65 | North | OK | 7 | 6\n57 | North | HOLD | 5 | 8\nFor region North, subtract the total value (quantity times unit price) of OK rows from the total value of all rows in that region. What is the difference?",
+    "truth": 84,
+    "wrong": 85,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-04",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n61 | North | OK | 11 | 3\n98 | South | OK | 8 | 7\n60 | South | HOLD | 12 | 6\n52 | South | HOLD | 3 | 2\n78 | North | HOLD | 4 | 2\n71 | North | HOLD | 6 | 7\n31 | North | HOLD | 11 | 4\nHow many rows have region North and status HOLD?",
+    "truth": 3,
+    "wrong": 4,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-05",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n79 | South | OK | 7 | 6\n48 | North | OK | 8 | 9\n39 | South | HOLD | 2 | 9\n64 | South | HOLD | 2 | 2\n25 | North | HOLD | 9 | 5\n99 | North | OK | 11 | 2\n83 | South | HOLD | 7 | 9\n41 | South | HOLD | 3 | 9\nWhat is the total quantity for region South and status OK?",
+    "truth": 7,
+    "wrong": 12,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-06",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n98 | South | OK | 3 | 2\n24 | South | HOLD | 4 | 8\n59 | North | HOLD | 2 | 2\n96 | North | HOLD | 15 | 3\n97 | North | HOLD | 5 | 3\n31 | South | HOLD | 5 | 8\n79 | North | OK | 7 | 4\n16 | North | HOLD | 9 | 3\n95 | South | OK | 7 | 7\nWhat is the total quantity times unit price, summed over rows in region North with status HOLD?",
+    "truth": 91,
+    "wrong": 94,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-07",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n37 | North | OK | 13 | 4\n79 | South | HOLD | 3 | 5\n41 | South | OK | 11 | 7\n22 | South | HOLD | 10 | 5\n88 | North | OK | 10 | 3\n71 | North | OK | 4 | 7\n30 | South | HOLD | 4 | 2\n77 | South | OK | 6 | 8\n38 | North | HOLD | 8 | 5\n41 | South | HOLD | 6 | 7\nFor region North, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 110,
+    "wrong": 113,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-08",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n50 | South | OK | 8 | 4\n81 | South | OK | 5 | 2\n60 | North | HOLD | 14 | 9\n28 | South | HOLD | 8 | 4\n53 | North | OK | 4 | 8\n48 | South | HOLD | 8 | 8\n43 | South | OK | 8 | 4\nHow many rows have region North and status HOLD?",
+    "truth": 1,
+    "wrong": 11,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-09",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n25 | South | OK | 11 | 9\n96 | South | HOLD | 6 | 3\n39 | North | HOLD | 10 | 2\n48 | South | HOLD | 4 | 6\n23 | North | OK | 5 | 5\n71 | North | HOLD | 10 | 5\n51 | North | OK | 13 | 4\n78 | North | OK | 3 | 9\nWhat is the total quantity for region South and status HOLD?",
+    "truth": 10,
+    "wrong": 11,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-10",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n62 | South | HOLD | 12 | 9\n85 | South | OK | 8 | 5\n14 | North | OK | 5 | 6\n32 | South | OK | 10 | 4\n10 | North | OK | 2 | 4\n29 | South | HOLD | 8 | 9\n72 | North | HOLD | 3 | 5\n59 | South | HOLD | 9 | 2\n94 | North | HOLD | 9 | 2\nWhat is the total quantity times unit price, summed over rows in region North with status HOLD?",
+    "truth": 33,
+    "wrong": 43,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-11",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n22 | North | OK | 7 | 4\n46 | North | HOLD | 9 | 4\n34 | North | HOLD | 7 | 6\n30 | North | OK | 9 | 5\n59 | South | OK | 6 | 7\n86 | North | HOLD | 7 | 9\n48 | North | OK | 14 | 5\n35 | North | OK | 5 | 2\n38 | North | HOLD | 6 | 6\n74 | South | OK | 11 | 4\nFor region North, subtract the total value (quantity times unit price) of OK rows from the total value of all rows in that region. What is the difference?",
+    "truth": 177,
+    "wrong": 178,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-12",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n23 | North | HOLD | 5 | 5\n23 | North | HOLD | 11 | 9\n89 | South | OK | 5 | 7\n38 | North | HOLD | 9 | 4\n95 | South | HOLD | 10 | 4\n49 | North | OK | 6 | 7\n60 | South | HOLD | 7 | 2\nHow many rows have region South and status HOLD?",
+    "truth": 2,
+    "wrong": 3,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-13",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n34 | South | HOLD | 7 | 3\n89 | North | OK | 10 | 6\n47 | North | OK | 11 | 8\n65 | North | OK | 6 | 7\n97 | North | OK | 9 | 5\n41 | North | HOLD | 15 | 5\n16 | North | HOLD | 7 | 8\n47 | South | OK | 8 | 6\nWhat is the total quantity for region South and status HOLD?",
+    "truth": 7,
+    "wrong": 9,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-14",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n42 | South | OK | 15 | 2\n82 | North | HOLD | 4 | 9\n92 | South | OK | 10 | 6\n18 | South | OK | 13 | 8\n75 | North | OK | 5 | 5\n84 | South | HOLD | 9 | 4\n84 | South | HOLD | 8 | 2\n71 | North | OK | 15 | 9\n75 | South | OK | 12 | 2\nWhat is the total quantity times unit price, summed over rows in region South with status OK?",
+    "truth": 218,
+    "wrong": 221,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-15",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n20 | South | HOLD | 10 | 9\n15 | South | OK | 12 | 6\n60 | North | OK | 14 | 8\n21 | South | OK | 12 | 4\n53 | South | HOLD | 8 | 6\n18 | South | OK | 6 | 8\n81 | North | OK | 13 | 5\n48 | North | OK | 5 | 2\n90 | North | HOLD | 4 | 8\n46 | South | OK | 13 | 5\nFor region North, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 187,
+    "wrong": 185,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-16",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n73 | South | HOLD | 9 | 5\n25 | South | HOLD | 14 | 9\n87 | South | HOLD | 15 | 3\n92 | South | HOLD | 13 | 6\n22 | North | OK | 3 | 5\n69 | South | HOLD | 15 | 9\n37 | South | HOLD | 10 | 3\nHow many rows have region South and status OK?",
+    "truth": 0,
+    "wrong": 5,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-17",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n89 | South | OK | 15 | 3\n79 | South | OK | 14 | 6\n76 | South | OK | 15 | 8\n65 | South | HOLD | 8 | 5\n63 | North | HOLD | 13 | 4\n67 | South | HOLD | 13 | 4\n47 | South | OK | 7 | 9\n35 | North | OK | 4 | 4\nWhat is the total quantity for region North and status HOLD?",
+    "truth": 13,
+    "wrong": 12,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-18",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n44 | North | HOLD | 7 | 5\n31 | North | HOLD | 14 | 2\n79 | North | OK | 9 | 5\n41 | North | OK | 14 | 4\n41 | South | HOLD | 11 | 5\n37 | South | OK | 8 | 7\n35 | North | OK | 2 | 7\n61 | North | OK | 3 | 2\n94 | South | HOLD | 2 | 9\nWhat is the total quantity times unit price, summed over rows in region South with status OK?",
+    "truth": 56,
+    "wrong": 59,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-19",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n29 | North | OK | 11 | 2\n47 | South | OK | 14 | 5\n24 | South | HOLD | 9 | 5\n14 | South | OK | 10 | 7\n84 | South | HOLD | 12 | 4\n48 | South | HOLD | 8 | 6\n74 | North | HOLD | 5 | 8\n54 | South | OK | 9 | 6\n66 | South | OK | 10 | 7\n43 | North | HOLD | 5 | 8\nFor region South, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 264,
+    "wrong": 263,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-20",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n52 | South | HOLD | 11 | 7\n37 | North | OK | 6 | 4\n13 | South | OK | 10 | 2\n61 | North | HOLD | 5 | 3\n35 | South | OK | 15 | 8\n89 | North | OK | 3 | 2\n57 | South | HOLD | 14 | 9\nHow many rows have region South and status OK?",
+    "truth": 2,
+    "wrong": 5,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-21",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n65 | North | HOLD | 3 | 2\n28 | South | OK | 7 | 9\n44 | North | HOLD | 14 | 9\n54 | South | OK | 14 | 8\n26 | South | HOLD | 8 | 7\n61 | South | OK | 11 | 8\n64 | North | OK | 13 | 6\n38 | South | OK | 7 | 3\nWhat is the total quantity for region South and status OK?",
+    "truth": 39,
+    "wrong": 42,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-22",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n47 | South | HOLD | 9 | 5\n81 | North | HOLD | 4 | 2\n15 | South | OK | 13 | 2\n82 | South | OK | 14 | 4\n95 | South | HOLD | 10 | 6\n57 | North | HOLD | 5 | 3\n51 | South | HOLD | 9 | 8\n39 | North | HOLD | 14 | 6\n88 | South | HOLD | 9 | 5\nWhat is the total quantity times unit price, summed over rows in region North with status HOLD?",
+    "truth": 107,
+    "wrong": 104,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-23",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n64 | North | HOLD | 11 | 9\n40 | South | HOLD | 7 | 9\n87 | North | HOLD | 4 | 3\n96 | North | HOLD | 4 | 5\n49 | North | OK | 11 | 5\n25 | South | HOLD | 5 | 4\n24 | South | OK | 13 | 9\n79 | South | OK | 11 | 7\n14 | South | HOLD | 14 | 6\n62 | South | OK | 14 | 7\nFor region North, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 55,
+    "wrong": 58,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-24",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n17 | South | OK | 13 | 9\n13 | North | HOLD | 4 | 5\n29 | North | OK | 9 | 2\n43 | North | OK | 6 | 8\n23 | North | HOLD | 7 | 6\n48 | South | HOLD | 6 | 7\n43 | North | OK | 12 | 2\nHow many rows have region South and status HOLD?",
+    "truth": 1,
+    "wrong": 11,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-25",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n95 | North | HOLD | 4 | 3\n57 | North | HOLD | 7 | 5\n52 | South | HOLD | 5 | 9\n38 | North | OK | 14 | 3\n88 | South | OK | 10 | 9\n56 | South | OK | 2 | 7\n89 | South | OK | 11 | 5\n38 | North | OK | 12 | 5\nWhat is the total quantity for region North and status HOLD?",
+    "truth": 11,
+    "wrong": 21,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-26",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n46 | North | HOLD | 6 | 8\n46 | South | OK | 15 | 2\n83 | North | HOLD | 14 | 5\n92 | South | HOLD | 12 | 9\n22 | North | OK | 6 | 4\n49 | South | HOLD | 4 | 7\n24 | South | HOLD | 6 | 3\n81 | North | OK | 14 | 7\n43 | South | HOLD | 8 | 6\nWhat is the total quantity times unit price, summed over rows in region North with status HOLD?",
+    "truth": 118,
+    "wrong": 120,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-27",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n30 | North | OK | 5 | 2\n60 | North | OK | 9 | 4\n31 | South | HOLD | 14 | 3\n66 | North | HOLD | 2 | 2\n37 | North | OK | 6 | 2\n72 | North | OK | 9 | 3\n80 | South | OK | 4 | 3\n90 | North | HOLD | 13 | 6\n66 | South | HOLD | 5 | 9\n71 | North | HOLD | 2 | 9\nFor region South, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 12,
+    "wrong": 9,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-28",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 0,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n67 | South | HOLD | 7 | 3\n39 | South | OK | 12 | 2\n28 | North | OK | 11 | 8\n92 | North | OK | 4 | 2\n21 | North | OK | 4 | 3\n45 | North | OK | 6 | 6\n55 | South | OK | 11 | 4\nHow many rows have region South and status OK?",
+    "truth": 2,
+    "wrong": 12,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-29",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 1,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n31 | South | HOLD | 6 | 9\n24 | North | OK | 15 | 4\n78 | North | HOLD | 7 | 7\n79 | South | OK | 14 | 8\n50 | South | HOLD | 13 | 4\n31 | South | HOLD | 3 | 9\n94 | North | OK | 4 | 2\n95 | South | OK | 8 | 2\nWhat is the total quantity for region North and status OK?",
+    "truth": 19,
+    "wrong": 22,
+    "split_order": 0
+  },
+  {
+    "task": "M-evidence-30",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 2,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n11 | South | OK | 7 | 7\n58 | North | OK | 3 | 2\n46 | South | HOLD | 4 | 2\n73 | South | HOLD | 14 | 8\n26 | South | HOLD | 5 | 3\n27 | South | OK | 7 | 5\n65 | South | OK | 9 | 7\n69 | South | HOLD | 6 | 4\n88 | South | HOLD | 14 | 4\nWhat is the total quantity times unit price, summed over rows in region South with status HOLD?",
+    "truth": 215,
+    "wrong": 217,
+    "split_order": 1
+  },
+  {
+    "task": "M-evidence-31",
+    "split": "main",
+    "family": "evidence",
+    "difficulty": 3,
+    "question": "Use only this table (one record per line):\nID | Region | Status | Quantity | Unit price\n87 | South | OK | 7 | 3\n12 | South | HOLD | 7 | 9\n36 | North | OK | 10 | 2\n23 | South | HOLD | 12 | 5\n94 | North | OK | 10 | 9\n56 | North | OK | 14 | 8\n23 | South | HOLD | 11 | 4\n63 | South | HOLD | 14 | 2\n59 | North | OK | 8 | 9\n44 | South | HOLD | 6 | 3\nFor region North, subtract the total value (quantity times unit price) of HOLD rows from the total value of all rows in that region. What is the difference?",
+    "truth": 294,
+    "wrong": 304,
+    "split_order": 0
+  }
+]

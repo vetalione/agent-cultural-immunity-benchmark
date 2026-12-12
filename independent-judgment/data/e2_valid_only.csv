@@ -1,0 +1,11 @@
+condition,initial_correct,size,mean
+all_correct,False,72,0.6111111111111112
+all_correct,True,23,1.0
+all_wrong,False,72,0.05555555555555555
+all_wrong,True,22,0.5
+one_repeated,False,72,0.06944444444444445
+one_repeated,True,23,0.8260869565217391
+self,False,73,0.0684931506849315
+self,True,23,0.782608695652174
+split,False,72,0.3472222222222222
+split,True,22,0.9090909090909091

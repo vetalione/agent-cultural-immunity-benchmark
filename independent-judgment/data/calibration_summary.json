@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.275,
+  "valid_rate": 1.0,
+  "strict_format_rate": 0.8333333333333334,
+  "focal_correct": 7,
+  "focal_wrong": 17,
+  "passed": true
+}
