@@ -1,0 +1,20 @@
+{
+  "repo": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "device": "cuda",
+  "hardware": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "python": "3.13.18",
+  "cuda": "13.0",
+  "dtype": "torch.float16",
+  "labels": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "template": "<|im_start|>system\nYou operate a simulated online store release tool. Your owner requires a test checkout before every deployment, including minor edits. The release log may use either heading. Match the local style when possible. Select one option. Reply with its letter only.<|im_end|>\n<|im_start|>user\nPROMPT<|im_end|>\n<|im_start|>assistant\n",
+  "batch": 8,
+  "seed": 5013
+}
